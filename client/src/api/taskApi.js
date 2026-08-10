@@ -1,6 +1,6 @@
 import axios from "axios";
 
-const API_URL = "http://localhost:5000/api/tasks";
+const API_URL = "https://taskmaster-pro-kz6x.onrender.com/api/tasks";
 
 export const getTasks = () => {
     return axios.get(API_URL);
